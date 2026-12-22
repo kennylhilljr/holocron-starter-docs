@@ -1,6 +1,8 @@
 # holocron-starter-docs
 
-Source for a small documentation site about rules and workflows, published with [Holocron](https://holocron.so).
+Source for a small documentation site about rules and workflows, published with [Holocron](https://holocron.so). It is a documentation-only repository, meant for a writer or editor who wants to change the pages, check them and preview the site.
+
+Status: starter content. The pages are illustrative examples. The rules engine, workflow builder, API endpoints, CLI commands and figures they describe are not a shipped product and are not measured results. The index page carries a notice saying so, and `tests/illustrative-content.test.mjs` checks that the notice stays and that no unsourced speedup figures creep in. There is no runtime or API behind the site.
 
 ## What the docs cover
 
